@@ -7,7 +7,7 @@
 - 💻 Building Web Projects
 I am a computer science student
 
-### 🛠 Skills
+
 ## 🛠 Skills
 
 <p>
