@@ -5,9 +5,7 @@
 ### 🚀 About Me
 - 🌱 Learning Python
 - 💻 Building Web Projects
-
-
----
+I am a computer science student
 
 ### 🛠 Skills
 <p>
@@ -17,8 +15,3 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
